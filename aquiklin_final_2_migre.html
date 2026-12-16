@@ -569,6 +569,19 @@ tbody tr:hover { background:var(--bg2); }
 #aq-foot .aq-fb{max-width:1140px;margin:0 auto;padding-top:22px;display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;font-size:.8rem;color:#7d9b96}
 @media(max-width:900px){#aq-foot .aq-fg{grid-template-columns:1fr}}
 </style>
+<style id="aq-intro-css">
+.aq-intro{background:linear-gradient(180deg,#fbf8f1,#f4efe4);padding:56px 24px;font-family:"Segoe UI","Helvetica Neue",Arial,sans-serif}
+.aq-intro *{box-sizing:border-box}
+.aq-intro .aq-grid{max-width:1140px;margin:0 auto;display:grid;grid-template-columns:1.05fr 1fr;gap:48px;align-items:center}
+.aq-intro .aq-eyebrow{display:block;font-size:.78rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#4a7c59;margin-bottom:14px}
+.aq-intro h1{font-family:Georgia,"Iowan Old Style",serif;font-weight:600;font-size:clamp(2rem,4vw,3rem);line-height:1.15;color:#363F47;margin:0 0 20px}
+.aq-intro p{font-size:1.05rem;line-height:1.7;color:#5c6b66;margin:0 0 14px;max-width:560px}
+.aq-intro .aq-actions{display:flex;flex-wrap:wrap;gap:14px;margin-top:22px}
+.aq-intro .aq-btn{display:inline-block;padding:13px 26px;border-radius:999px;font-weight:700;font-size:.92rem;text-decoration:none;cursor:pointer;border:2px solid #363F47;background:#363F47;color:#fff;box-shadow:0 8px 20px rgba(54,63,71,.3);font-family:inherit}
+.aq-intro .aq-btn.ghost{background:transparent;color:#363F47;box-shadow:none}
+.aq-intro img{width:100%;height:420px;object-fit:cover;border-radius:18px;box-shadow:0 18px 40px rgba(0,0,0,.18);display:block}
+@media(max-width:860px){.aq-intro{padding:36px 20px}.aq-intro .aq-grid{grid-template-columns:1fr;gap:28px}.aq-intro img{height:260px}}
+</style>
 </head>
 <body>
 
@@ -609,13 +622,13 @@ tbody tr:hover { background:var(--bg2); }
     </ul></div>
   </div></div>
 </div>
-  <div class="login-hero">
+  <section class="aq-intro "><div class="aq-grid"><div>
+<span class="aq-eyebrow">Analyse de l'eau</span><h1>Comprendre l'eau de votre étang</h1><p>Vous introduisez les paramètres mesurés dans votre plan d'eau et vous obtenez une première interprétation de son équilibre.</p><p>L'analyse de plusieurs paramètres permet de mieux comprendre le fonctionnement biologique de l'étang et d'identifier les principaux points d'attention avant d'intervenir.</p>
+<div class="aq-actions"><button type="button" class="aq-btn" onclick="startAnalysis()">Commencer l'analyse</button><a href="#top-login-box" class="aq-btn ghost">Déjà client ? Se connecter</a></div></div>
+<img src="https://www.aquiklin.be/apres-eau-claire.jpg" alt="Étang à l'eau claire"></div></section>
+<div class="login-hero">
   <div class="login-card" style="max-width:640px">
-    <div class="login-logo">
-      <h1 style="display:block">Comprendre l'eau de votre étang</h1>
-      <p style="font-size:14px;color:#47554f;margin-top:8px;line-height:1.6">Introduisez les paramètres mesurés dans votre plan d'eau et obtenez une première interprétation de son équilibre.</p>
-    </div>
-    <p style="font-size:13px;color:var(--ink2);line-height:1.7;text-align:center;margin:0 0 1.4rem">L'analyse de plusieurs paramètres permet de mieux comprendre le fonctionnement biologique de l'étang et d'identifier les principaux points d'attention avant d'intervenir.</p>
+
 
     <div class="fdiv">Les paramètres de l'eau doivent être interprétés ensemble</div>
     <div style="font-size:12.5px;color:var(--ink2);line-height:1.75;background:var(--bg2);border-radius:var(--radius-sm);padding:.9rem 1rem;margin-bottom:1.4rem">
@@ -706,11 +719,6 @@ tbody tr:hover { background:var(--bg2); }
     </details>
   </section>
 
-  <div style="text-align:center;margin:0 0 1rem;font-size:12.5px;color:var(--ink3)">
-    <a href="https://www.aquiklin.be/" style="color:var(--ink2);text-decoration:none;margin:0 .6rem">Accueil Aquiklin</a>·
-    <a href="https://www.aquiklin.be/" style="color:var(--ink2);text-decoration:none;margin:0 .6rem">Lentilles d'eau</a>·
-    <a href="https://ilots.aquiklin.be/" style="color:var(--ink2);text-decoration:none;margin:0 .6rem">Îlots végétalisés</a>
-  </div>
   <p class="brand-footer">AQUIKLIN, un service de Klinkup, est partenaire certifié d'Aquiflor. Contenus et visuels non contractuels.<br>
     <a href="#" onclick="showAdminLogin();return false;" style="color:var(--ink3);font-size:11px">Administration</a>
   </p>
