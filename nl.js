@@ -10,6 +10,7 @@
     var o=lang==='nl'?'fr':'nl', n=document.createElement('li');
     n.id='aq-lang'; n.innerHTML='<a href="?lang='+o+'" hreflang="'+o+'" lang="'+o+'" title="'+(o==='nl'?'Nederlands':'Français')+'">'+o.toUpperCase()+'</a>';
     li.parentNode.insertBefore(n,li.nextSibling);
+    var y=document.createElement('style'); y.textContent='@media(min-width:901px) and (max-width:1230px){#aq-top .aq-burger{display:block}#aq-top .aq-menu{display:none;width:100%;flex:none}#aq-top .aq-menu.open{display:block}#aq-top .aq-nav-in{flex-wrap:wrap}#aq-top ul{flex-wrap:wrap;flex-direction:column;align-items:flex-start;gap:14px;padding-top:12px}}'; document.head.appendChild(y); // menu trop large entre 900 et 1230 px
   }
   if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',bouton); else bouton();
   if(lang!=='nl') return;
